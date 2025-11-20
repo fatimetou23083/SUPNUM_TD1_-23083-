@@ -11,11 +11,11 @@ public interface ServerService {
     
     Server renameServer(Long serverId, String newName);
     
-    Boolean getServerStatus(Long serverId);  // Utiliser Boolean (objet) au lieu de boolean pour permettre null
+    Boolean getServerStatus(Long serverId);  
     
     Server startServer(Long serverId);
     
     Server stopServer(Long serverId);
     
-    void deleteServer(Long serverId);  // Retour void
+    void deleteServer(Long serverId);  
 }
