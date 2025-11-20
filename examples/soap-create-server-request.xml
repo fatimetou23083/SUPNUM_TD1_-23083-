@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:ser="http://supnum.com/server-management">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <ser:createServerRequest>
+         <ser:name>Serveur Web 1</ser:name>
+         <ser:ipAddress>192.168.1.100</ser:ipAddress>
+      </ser:createServerRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+

@@ -73,6 +73,26 @@ public class ServerEndpoint {
         return response;
     }
 
+    @PayloadRoot(namespace = NAMESPACE_URI, localPart = "renameServerRequest")
+    @ResponsePayload
+    public RenameServerResponse renameServer(@RequestPayload RenameServerRequest request) {
+        Server server = serverService.renameServer(request.getId(), request.getNewName().trim());
+        
+        RenameServerResponse response = new RenameServerResponse();
+        response.setServer(mapToSoapServer(server));
+        return response;
+    }
+
+    @PayloadRoot(namespace = NAMESPACE_URI, localPart = "deleteServerRequest")
+    @ResponsePayload
+    public DeleteServerResponse deleteServer(@RequestPayload DeleteServerRequest request) {
+        serverService.deleteServer(request.getId());
+        
+        DeleteServerResponse response = new DeleteServerResponse();
+        response.setMessage("Serveur supprimé avec succès");
+        return response;
+    }
+
     private com.supnum.server_management.soap.Server mapToSoapServer(Server server) {
         com.supnum.server_management.soap.Server soapServer = new com.supnum.server_management.soap.Server();
         soapServer.setId(server.getId());

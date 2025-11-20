@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:ser="http://supnum.com/server-management">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <ser:renameServerRequest>
+         <ser:id>1</ser:id>
+         <ser:newName>Nouveau Nom Serveur</ser:newName>
+      </ser:renameServerRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+

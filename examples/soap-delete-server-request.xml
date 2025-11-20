@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:ser="http://supnum.com/server-management">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <ser:deleteServerRequest>
+         <ser:id>1</ser:id>
+      </ser:deleteServerRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
